@@ -1,0 +1,26 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="1.195597">
+<testsuite name="APITest.spec.js" timestamp="2025-09-18T01:42:08.870Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.153" errors="0">
+<testcase name="Get User" classname="APITest.spec.js" time="0.153">
+<system-out>
+<![CDATA[Response is:=> [object Promise]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="APITest.spec.js" timestamp="2025-09-18T01:42:08.870Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.13" errors="0">
+<testcase name="Get User" classname="APITest.spec.js" time="0.13">
+<system-out>
+<![CDATA[Response is:=> [object Promise]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="APITest.spec.js" timestamp="2025-09-18T01:42:08.870Z" hostname="webkit" tests="1" failures="0" skipped="0" time="0.168" errors="0">
+<testcase name="Get User" classname="APITest.spec.js" time="0.168">
+<system-out>
+<![CDATA[Response is:=> [object Promise]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
